@@ -1,0 +1,14 @@
+<h2>CRUD de Produtos</h2>
+
+<div>
+  <input [(ngModel)]="novo.nome" placeholder="Nome">
+  <input [(ngModel)]="novo.preco" type="number" placeholder="Preço">
+  <button (click)="adicionar()">Adicionar</button>
+</div>
+
+<ul>
+  <li *ngFor="let p of produtos">
+    {{ p.nome }} - R$ {{ p.preco }}
+    <button (click)="remover(p.id)">Remover</button>
+  </li>
+</ul>
